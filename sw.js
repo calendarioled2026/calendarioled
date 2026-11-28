@@ -1,4 +1,4 @@
-const CACHE = "nano-led-v6";
+const CACHE = "nano-led-v7";
 const FILE = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {

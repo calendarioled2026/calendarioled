@@ -1,7 +1,7 @@
 {
   "id": "./index.html",
-  "name": "Nano LED",
-  "short_name": "Nano LED",
+  "name": "Calendario LED",
+  "short_name": "Calendario LED",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
